@@ -84,7 +84,7 @@ export default function GenerateNoteModal({ topic, replacesNote, currentNote, pr
           placeholder={refining ? 'Opisz własnymi słowami, co zmienić' : undefined}
           maxLength={1000} rows={4} disabled={loading} required={refining} autoFocus />
         {refining
-          ? <small>OpenAI otrzyma bieżący tekst notatki i Twoje wytyczne.</small>
+          ? <small>AI otrzyma bieżący tekst notatki i Twoje wytyczne.</small>
           : <small>Puste pole użyje opisu tematu, jeśli został dodany.</small>}
         {!refining && <>
           <label htmlFor="ai-note-difficulty">Poziom szczegółowości szkicu</label>
